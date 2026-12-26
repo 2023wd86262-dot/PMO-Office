@@ -1,0 +1,13 @@
+PMO OFFICE - PROJECT PLAN
+
+Project Name: PMO Asset Management
+Objective: Maintain and track organizational IT assets.
+
+Project Activities:
+1. Identify available IT assets.
+2. Maintain the inventory repository.
+3. Track asset allocation and availability.
+4. Update project documentation.
+5. Synchronize changes with the central GitHub repository.
+
+Project Status: In Progress
